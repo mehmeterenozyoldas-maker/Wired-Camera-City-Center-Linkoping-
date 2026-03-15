@@ -1,0 +1,7 @@
+{
+  "name": "Entangled Spatiotemporal Manifolds",
+  "description": "Interactive WebGPU volumetric video processing sculpture for city center.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
